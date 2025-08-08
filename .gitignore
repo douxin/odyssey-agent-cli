@@ -51,6 +51,11 @@ ehthumbs.db
 /coverage
 .nyc_output
 
+.claude
+
 # Temporary files
 # 一些工具生成的临时文件
 .tmp
+out/
+metaso.md
+odyssey-prd.md
