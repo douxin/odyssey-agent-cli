@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                     // 目标 JavaScript 版本
+    "module": "NodeNext",                    // 使用最新的 Node.js 模块系统
+    "moduleResolution": "NodeNext",          // 模块解析策略
+    "outDir": "./dist",                      // 编译后 JavaScript 文件的输出目录
+    "rootDir": "./src",                      // TypeScript 源文件的根目录
+    "esModuleInterop": true,                 // 允许与 CommonJS 模块更好地互操作
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                          // 启用所有严格类型检查选项
+    "skipLibCheck": true
+  }
+}

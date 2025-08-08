@@ -1,0 +1,56 @@
+# .gitignore for Node.js + TypeScript Project
+
+# Dependencies
+# 包管理器生成的依赖目录，不应上传到版本库
+/node_modules
+
+# Build output
+# TypeScript 编译后生成的 JavaScript 文件目录
+/dist
+
+# Logs
+# 运行时或npm生成的日志文件
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment variables
+# 包含密钥和环境配置的 .env 文件，绝不应上传
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Operating System Files
+# macOS 系统自动生成的文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows 系统自动生成的文件
+Thumbs.db
+ehthumbs.db
+
+# IDE / Editor directories
+# 编辑器（如 VS Code）的用户特定配置文件
+# 允许共享的配置文件（如 settings.json）可以被追踪
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea
+
+# Test & Coverage Reports
+# 测试运行器或覆盖率工具生成的报告目录
+/coverage
+.nyc_output
+
+# Temporary files
+# 一些工具生成的临时文件
+.tmp
